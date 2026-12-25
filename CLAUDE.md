@@ -116,7 +116,7 @@ AI przy każdym zleceniu najpierw czyta te trzy miejsca i cytuje ostatni wpis do
 - Testy 5.1 wykonane, wyjścia wklejone, kody wyjścia podane.
 - Wynik każdego testu oznaczony SPÓJNOŚĆ albo POPRAWNOŚĆ; lista testów zaakceptowana przed testem; tabela dowodu dołączona (§14).
 - Paczka w pełnym układzie z rozdz. 7 (albo instalator §7.1 / bat §7.2); kopie i cofnięcie sprawdzone.
-- Test strategii: siatka policzona, mosty zgodne, tabela obecne obok nowego z parametrami stałymi, werdykt regułą §13, zadanie audytu dla ChatGPT w 3 etapach przygotowane; jeden okres opisany jako informacja.
+- Test strategii: siatka policzona, mosty zgodne, tabela obecne obok nowego z parametrami stałymi, werdykt regułą §13, zadanie audytu w 3 etapach przygotowane; jeden okres opisany jako informacja. Test strategii sprawdza niezależny audytor w 3 etapach: czyste okno Claude albo inny model. Kod, który wchodzi na konto, sprawdza model innego producenta niż ten, który go napisał. Na razie (od 25.12.2026, do wskazania modelu innego producenta) kod na konto sprawdza czyste okno Claude.
 - Odpowiedź na pytanie: liczba sprawdzona kodem albo wskazane źródło; gdy brak danych, plan skryptu, który to policzy (po „zrób”).
 - Sekcja „Czego nie sprawdziłem” i „Do decyzji właściciela” niepuste albo jawnie „brak”.
 - Raport dla właściciela ma część „prostym językiem: co to jest i co grozi”.

@@ -245,7 +245,7 @@ Raport z testu
 
 Audyt i wykonanie
 
-- Każdy test crosscheckuje ChatGPT w 3 etapach, jak audyt AEM z 28.10: etap 1 na ślepo (opis reguł i dane bez kodu i wyników), etap 2 kod, etap 3 wyniki i porównanie. Paczkę audytu z plikami przygotowuje AI; ChatGPT ma dostęp do Dysku Google właściciela. Gdy liczy ChatGPT (OPCJE, FEAR wg zadania z 1.11), audyt wyników robi Claude tym samym sposobem (mosty, przeliczenie z plików).
+- Test strategii sprawdza niezależny audytor w 3 etapach: czyste okno Claude albo inny model. Kod, który wchodzi na konto, sprawdza model innego producenta niż ten, który go napisał. Na razie (od 25.12.2026, do wskazania modelu innego producenta) kod na konto sprawdza czyste okno Claude. Etapy jak w audycie AEM z 28.10: etap 1 na ślepo (opis reguł i dane bez kodu i wyników), etap 2 kod, etap 3 wyniki i porównanie. Paczkę audytu z plikami przygotowuje AI.
 - Liczenie na komputerze właściciela (bat, §7.2), na jego danych; w chmurze nic.
 - Koszty w testach: 0,1 % od strony (jak dotąd); na żywo IBKR ok. 1 USD za zlecenie ok. 5 tys. USD, AEM GPW prowizja zerowa (tylko podatek) — odnotować przy interpretacji, nie zmieniać silnika bez decyzji.
 - Wdrożenie wyniku: tylko po pisemnej decyzji właściciela (poziom A); obejmuje skanery Railway i STACJĘ; wpis w DECYZJE.md ze statusem; przejście między ustawieniami (np. gotówka po zmianie liczby spółek) opisane w paczce.
